@@ -32,7 +32,7 @@ Setelah kompilasi berhasil, akan muncul file `a.exe` yang bisa dijalankan di ter
 
 ## Cara Membuka DFD dan Flowchart
 
-Bukalah web [draw.io](draw.io), tekan tombol `Open Existing Diagram`, cari folder lokasi `DFD dan Flowchart Modul 4 Praktikum PMP.drawio`. Disini akan terlihat beberapa tab untuk tiap DFD dan Flowchart yang telah dibuat.
+Bukalah web [draw.io](https://app.diagrams.net/), tekan tombol `Open Existing Diagram`, cari folder lokasi `DFD dan Flowchart Modul 4 Praktikum PMP.drawio`. Disini akan terlihat beberapa tab untuk tiap DFD dan Flowchart yang telah dibuat.
 
 ## Pesan dari Praktikan
 
